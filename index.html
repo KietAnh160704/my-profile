@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đỗ Anh Kiệt | .NET & AI Developer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --dark-bg: #0f172a;
+            --accent-color: #4f46e5;
+            --ai-glow: #8b5cf6;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            scroll-behavior: smooth;
+        }
+
+        .hero-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            padding: 120px 0 180px 0;
+            clip-path: polygon(0 0, 100% 0, 100% 88%, 0% 100%);
+        }
+
+        .navbar {
+            backdrop-filter: blur(15px);
+            background: rgba(255, 255, 255, 0.8) !important;
+        }
+
+        .card-custom {
+            border: none;
+            border-radius: 24px;
+            transition: all 0.4s ease;
+            background: #ffffff;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-custom:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        .tech-badge {
+            background: #eff6ff;
+            color: #2563eb;
+            font-size: 0.75rem;
+            padding: 0.5rem 1rem;
+            border-radius: 12px;
+            font-weight: 700;
+            margin-right: 6px;
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+
+        .project-header {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: white;
+            border-radius: 20px 20px 0 0;
+        }
+
+        .ai-tag {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(45deg, #8b5cf6, #ec4899);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: 800;
+            z-index: 10;
+        }
+
+        footer {
+            background: #0f172a;
+            padding: 80px 0 40px;
+        }
+
+        .btn-primary-custom {
+            background: var(--primary-color);
+            color: white;
+            border-radius: 12px;
+            padding: 12px 30px;
+            font-weight: 700;
+            border: none;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .profile-img {
+            width: 320px;
+            /* Chỉnh kích thước to nhỏ tùy ý Kiệt nhé */
+            height: 320px;
+            object-fit: cover;
+            /* Giữ đúng tỷ lệ khuôn mặt */
+            border-radius: 50%;
+            /* Làm hình tròn */
+            border: 8px solid rgba(255, 255, 255, 0.1);
+            /* Viền mờ */
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.4);
+            /* Đổ bóng tím mờ kiểu AI */
+            transition: transform 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+            /* Rê chuột vào ảnh hơi phóng to ra chút */
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-800 fs-3 text-primary" href="#">KIET<span class="text-dark">.AI</span></a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center fw-600">
+                    <li class="nav-item"><a class="nav-link px-3" href="#about">Về mình</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#skills">Kỹ năng</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#projects">Dự án</a></li>
+                    <li class="nav-item ms-lg-4">
+                        <a class="btn btn-primary-custom" href="https://m.me/a.kiet.481238/" target="_blank">Kết nối ngay</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 d-none d-lg-block text-center">
+                    <img src="img/image.png" class="profile-img" alt="Đỗ Anh Kiệt">
+                </div>
+
+                <div class="col-lg-7 text-center text-lg-start">
+                    <h6 class="text-uppercase fw-bold mb-3" style="letter-spacing: 3px; color: #60a5fa;">AI & .NET
+                        Developer Specialist</h6>
+                    <h1 class="display-1 fw-800 mb-4">Đỗ Anh Kiệt</h1>
+                    <p class="lead mb-5 opacity-75 fs-4">Kiến tạo trải nghiệm Web thông minh với **.NET Core** và thuật
+                        toán **Machine Learning**. Luôn tối ưu hóa hiệu suất và chất lượng chuẩn QC.</p>
+                    <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+                        <a href="https://github.com/KietAnh160704" target="_blank"
+                            class="btn btn-light btn-lg px-4 fw-800 shadow">
+                            <i class="fa-brands fa-github me-2"></i> GitHub
+                        </a>
+                        <a href="https://www.facebook.com/a.kiet.481238/" target="_blank"
+                            class="btn btn-outline-light btn-lg px-4">
+                            <i class="fa-brands fa-facebook me-2"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5 bg-light" id="projects">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-800">Đồ án & Sản phẩm tiêu biểu</h2>
+                <p class="text-muted">Minh chứng cho năng lực thực tế qua các sản phẩm mã nguồn mở</p>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <div class="card card-custom h-100 overflow-hidden shadow">
+                        <div class="ai-tag">COSINE SIMILARITY</div>
+                        <div class="project-header" style="background: linear-gradient(45deg, #2563eb, #4f46e5);">
+                            <i class="fa-solid fa-users-viewfinder"></i>
+                        </div>
+                        <div class="card-body p-4">
+                            <span class="badge bg-primary mb-2 px-3">Đồ án Chuyên ngành</span>
+                            <h4 class="fw-bold">AI Social Network Platform</h4>
+                            <p class="text-muted small">
+                                <strong>Tính năng đột phá:</strong> Hệ thống tự động phân tích đặc điểm và hành vi người
+                                dùng. Sử dụng thuật toán <strong>Cosine Similarity</strong> để tính toán độ tương đồng
+                                giữa các vector nội dung, từ đó đề xuất bài viết phù hợp nhất trên bảng tin.
+                            </p>
+                            <div class="mb-4">
+                                <span class="tech-badge">.NET Core API</span>
+                                <span class="tech-badge">Machine Learning Algorithm</span>
+                                <span class="tech-badge">SQL Server</span>
+                            </div>
+                            <div class="d-grid">
+                                <a href="https://github.com/KietAnh160704/DoAnChuyenNganh.git" target="_blank"
+                                    class="btn btn-primary fw-bold rounded-pill shadow-sm">
+                                    <i class="fa-brands fa-github me-2"></i> Xem Repo Đồ án
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card card-custom h-100 overflow-hidden shadow">
+                        <div class="ai-tag">COMPUTER VISION</div>
+                        <div class="project-header" style="background: linear-gradient(45deg, #f59e0b, #d97706);">
+                            <i class="fa-solid fa-wand-magic-sparkles text-white"></i>
+                        </div>
+                        <div class="card-body p-4">
+                            <span class="badge bg-warning text-dark mb-2 px-3">Dự án Cá nhân</span>
+                            <h4 class="fw-bold">Smart BookStore AI</h4>
+                            <p class="text-muted small">
+                                <strong>Tính năng nổi bật:</strong> Tích hợp công nghệ nhận diện hình ảnh để tự động
+                                trích xuất thông tin Tên sách/Tác giả từ ảnh bìa. Ứng dụng giúp tối ưu hóa việc nhập dữ
+                                liệu và quản lý kho hàng thông minh.
+                            </p>
+                            <div class="mb-4">
+                                <span class="tech-badge">JavaScript AI</span>
+                                <span class="tech-badge">OCR Technology</span>
+                                <span class="tech-badge">Local Storage</span>
+                            </div>
+                            <div class="d-grid">
+                                <a href="https://github.com/KietAnh160704/BookStore.git" target="_blank"
+                                    class="btn btn-warning fw-bold rounded-pill text-white shadow-sm">
+                                    <i class="fa-brands fa-github me-2"></i> Xem Repo BookStore
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center text-white" id="contact">
+        <div class="container">
+            <h2 class="fw-800 mb-4">ĐỖ ANH KIỆT<span class="text-primary">.</span></h2>
+            <div class="d-flex justify-content-center gap-4 mb-4">
+                <a href="https://github.com/KietAnh160704" class="text-white fs-3"><i
+                        class="fa-brands fa-github"></i></a>
+                <a href="https://www.facebook.com/a.kiet.481238/" class="text-white fs-3"><i
+                        class="fa-brands fa-facebook"></i></a>
+            </div>
+            <p class="opacity-50 small mb-0">© 2026 Đỗ Anh Kiệt. Designed for Excellence.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
